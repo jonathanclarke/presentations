@@ -799,7 +799,7 @@ move to links. Don't rush into Q&A.
 - **OpenSpec**: openspec.dev
 - **Beads**: github.com/gastownhall/beads
 - **Claude Code**: claude.com/code
-- **This deck**: github.com/jonathanclarke/ruby-nepal-slides-2026-05-15
+- **This deck**: git@github.com:jonathanclarke/presentations.git
 
 <span class="small muted">
 github.com/jonathanclarke · mastodon.ie/@jonathanclarke
